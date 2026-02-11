@@ -86,22 +86,19 @@ export const useAdmin = () => {
 
 ## 2. 개선 방향 (TO-BE)
 
-- 게시글 관리 도메인을 `writing`에서 `posts`로 명확히 변경하여 모듈의 역할을 분명히 함
-- 게시글 편집 기능과 관련된 UI, 훅, 서비스 로직을 `posts` 도메인 내로 통합하여 관리 효율성을 높임
-- `src/app/admin/posts/editor/` 디렉토리를 신설하여 게시글 편집 관련 컴포넌트들을 한 곳에 모으고, `usePostForm.ts` 훅을 통해 폼 관리 로직을 표준화함
-
-
+- `hooks/common`의 권한 훅 파일 삭제(`src/hooks/common/useAdminMode.ts`)와 `providers` 영역 파일 수정(`src/providers/AdminProvider.tsx`, `src/providers/AuthContext.tsx`)을 통해 권한 접근 경로를 `providers` 중심으로 재배치
+- `admin` 페이지/레이아웃/공통 컴포넌트와 `hooks` 도메인 파일을 동시에 수정하여 권한 참조 지점을 한 축으로 정렬
 
 ## 3. 예상 영향 범위 (Side Effects)
 
-- `writing` 관련 파일들이 삭제되고 `posts` 관련 파일들로 대체되었으므로, 기존 `writing` 모듈을 참조하는 모든 코드에서 오류가 발생할 수 있음
-- 특히 `src/app/admin/writing/page.tsx`가 삭제됨에 따라 해당 경로를 사용하는 라우팅 설정이 변경되어야 함
-- `useWritingForm.ts`, `services/writing/client.ts`, `services/writing/server.ts`가 삭제되었으므로, 해당 훅 및 서비스 함수를 사용하는 코드에서 수정이 필요
-
-
+- 관리자 라우트/레이아웃: `src/app/admin/layout.tsx`, `src/app/admin/backlog/page.tsx`
+- 메인 backlog 클라이언트: `src/app/(main)/backlog/BacklogClient.tsx`
+- 관리자 공통 UI: `src/components/admin/layout/AdminPageLayout.tsx`, `src/components/admin/common/AdminAuthGuard.tsx`
+- 도메인 훅: `src/hooks/categories/useCategories.ts`, `src/hooks/posts/usePostForm.ts`, `src/hooks/project/useProjectManagement.ts`
+- 권한 Provider 계층: `src/providers/AdminProvider.tsx`, `src/providers/AuthContext.tsx`
 
 ## 4. 결과 및 회고
 
-- 게시글 관리 기능의 도메인 명칭이 `posts`로 일관되게 변경되어 코드 이해도가 향상되었음
-- `posts` 도메인 내에서 관련 파일들이 더 구조화되고, 특히 `editor` 하위에 편집 관련 로직이 모여 응집력이 높아졌음
-- 삭제된 `writing` 관련 파일들을 통해 불필요한 코드가 제거되어 전체 코드 베이스가 간결해졌음
+- 권한 소스 단일화로 판단 기준이 명확해짐
+  - 관리자 권한 판정이 AdminProvider → useAdmin() 한 경로로 통합됨
+  - 페이지·컴포넌트별로 상이하던 권한 기준이 제거됨
