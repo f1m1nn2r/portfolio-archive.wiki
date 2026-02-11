@@ -1,3 +1,21 @@
+> Category: Refactoring  
+> Status: ✅ Done
+
+---
+
+## 🧾 작업 메타데이터
+
+| 항목 | 내용 |
+|---|---|
+| 관련 파일 | `src/app/admin/posts/**`, `src/hooks/posts/**`, `src/services/posts/**` |
+| 작업 유형 | 가독성 향상, 중복 코드 제거 |
+| 난이도 | 중 |
+| 공수 | 중 |
+| 작업일 | 2026-02-10 |
+
+---
+
+
 ## 1. 현상 및 문제점 (AS-IS)
 
 - 기존 writing이라는 명칭의 모듈이 posts와 같은 명확한 도메인 명칭이 아니었음
