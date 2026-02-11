@@ -1,7 +1,3 @@
-## 📘 Wiki
-
-- [[Home]]
-
 ## 🧱 Refactoring
 - [[Writing → Posts 도메인 리팩토링]]
 
