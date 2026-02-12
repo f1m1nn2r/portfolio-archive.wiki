@@ -6,7 +6,6 @@
 
 🔗 [GitHub Repository](https://github.com/Taskry/NextTaskry) | [Figma](https://www.figma.com/design/KCmP7czpoeLBsDDcyrPrS2/Taskry?node-id=2-319&t=OknqigF7Pkj8Xziz-1)
 
----
 
 `작업 기간`
 
