@@ -11,9 +11,9 @@
 - [[Library Management]]
 
 ## 💻 Project Overview
-- 
-
-## 🧠 Backlog & Decision Log
 - [[KTC-Taskry|[[KTC] Taskry]] - 칸반보드 기반 프로젝트 관리 협업 환경을 제공하는 웹 기반 협업툴
 - [[KTC-DANCADE|[[KTC] DAN-CADE]] - 탑뷰 오락실을 돌아다니며 친구들과 미니게임을 즐기는 어린이 대상 멀티플레이 오락실 플랫폼
-- [[KTC-POPCON|[[KTC] POP-CON]] - 추첨·경매 기반 Two-Track 구조를 통해 팝업스토어 입장 예약을 공정하고 안정적으로 처리하는 전용 플랫폼
+- [[KTC-POPCON|[[KTC] POP-CON]] - 추첨·경매 기반 Two-Track 구조를 통해 팝업스토어 입장 예약을 공정하고 안정적으로 처리하는 전용 플랫폼 
+
+## 🧠 Backlog & Decision Log
+- 
