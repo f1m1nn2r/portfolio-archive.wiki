@@ -14,4 +14,6 @@
 - 
 
 ## 🧠 Backlog & Decision Log
-- 
+- [[[KTC] Taskry]]
+- [[[KTC] DAN-CADE]]
+- [[[KTC] POP-CON]]
