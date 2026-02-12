@@ -16,4 +16,4 @@
 - [[KTC-POPCON|[[KTC] POP-CON]] - 추첨·경매 기반 Two-Track 구조를 통해 팝업스토어 입장 예약을 공정하고 안정적으로 처리하는 전용 플랫폼 
 
 ## 🧠 Backlog & Decision Log
-- 
+👉 [Backlog & Decision Log](https://github.com/f1m1nn2r/portfolio-archive/wiki/%F0%9F%A7%A0-Backlog-&-Decision-Log)
