@@ -78,16 +78,20 @@
 
 # 📷 UI 시각 자료 일부
 
+### 맵 기반 상호작용 + 게임 진입
+
+![무제](https://github.com/user-attachments/assets/e9da4a15-fb63-4634-8758-8030f16d262f)
+
 ### 오목 싱글 플레이 (GPT AI 연동)
 
-![무제](https://github.com/user-attachments/assets/35dc49da-95b1-4cec-9110-7134a9ca0924)
+![무제](https://github.com/user-attachments/assets/5a0eb722-494b-41c0-ab92-817f54c4bae5)
 
 - 오목 AI 대전은 턴제 구조로 구현되어 있으며,<br/>
 사용자 입력 후 AI 수 계산(비동기)과 게임 상태 갱신이 순차적으로 처리
 
 ### 오목 온라인 모드
 
-![화면 기록 2026-02-12 오후 11 54 13](https://github.com/user-attachments/assets/4a211954-a673-460f-a0fa-d00f3d93f1ec)
+![무제](https://github.com/user-attachments/assets/facc5758-615c-4863-accc-69396519d1e6)
 
 - 다중 클라이언트(브라우저/탭) 접속을 통한 멀티플레이 진입 검증
 - 멀티플레이 공통 로직 분리를 통해 동기화 및 상태 공유 구조를 테스트
