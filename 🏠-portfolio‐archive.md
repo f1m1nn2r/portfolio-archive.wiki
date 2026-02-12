@@ -7,11 +7,11 @@
 - [[Writing → Posts 도메인 리팩토링]]
 - [[useAdminMode → useAdmin 훅 통합 리팩토링]]
 
-## 🧭 아키텍처
-- [[Frontend Architecture]]
-
 ## 📦 Library Management
 - [[Library Management]]
+
+## 🧭 아키텍처
+- [[Frontend Architecture]]
 
 ## 💻 Project Overview
 - [[KTC-Taskry|[[KTC] Taskry]] - 칸반보드 기반 프로젝트 관리 협업 환경을 제공하는 웹 기반 협업툴
