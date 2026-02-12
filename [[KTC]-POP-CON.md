@@ -4,7 +4,7 @@
 
 - 인기 팝업스토어의 입장 예약을 **공정하고 안정적으로 처리**하면서, 초과 수요를 합법적이고<br/> 투명한 방식으로 수익화하는 **Two-Track(추첨/경매) 기반 팝업 전용 플랫폼**
 
-🔗 
+🔗 [GitHub Repository](https://github.com/kt-cloud-TECHUP-T1/pop-con-frontend)
 
 `작업 기간`
 
