@@ -2,7 +2,9 @@
 
 `프로젝트 한 줄 요약`
 
-- 칸반보드 기반 프로젝트 관리 협업 환경을 제공하는 웹 기반 협업툴
+칸반보드 기반 프로젝트 관리 협업 환경을 제공하는 웹 기반 협업툴
+
+🔗 [GitHub Repository](https://github.com/Taskry/NextTaskry)
 
 `작업 기간`
 
