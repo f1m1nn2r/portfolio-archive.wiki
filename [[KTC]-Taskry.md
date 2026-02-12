@@ -6,6 +6,8 @@
 
 🔗 [GitHub Repository](https://github.com/Taskry/NextTaskry) | [Figma](https://www.figma.com/design/KCmP7czpoeLBsDDcyrPrS2/Taskry?node-id=2-319&t=OknqigF7Pkj8Xziz-1)
 
+---
+
 `작업 기간`
 
 - 2025년 11월 1일~2025년 12월 3일
@@ -14,6 +16,8 @@
 
 - 프론트엔드 개발
 - 회의록 작성 및 관리, 와이어프레임/디자인 작업, 발표 자료 작업
+
+---
 
 ## [맡은 역할]
 
@@ -38,6 +42,8 @@
 | 공지사항 | 서비스 공지 | 권한에 따른 CRUD, 페이지네이션 |
 | 공지사항 관리자 | 공지사항 관리 | CRUD, 페이지네이션, 권한 처리 |
 
+---
+
 ## [기술 선택 이유]
 
 1. Tailwind CSS & class-variance-authority (CVA)
@@ -47,6 +53,8 @@
 2. **React Hot Toast**
     - CRUD 작업 후 사용자에게 즉각적인 피드백 주는 것이 중요
     - → 가볍고 설정이 간편한 `react-hot-toast` 를 사용하여 전역적인 알림 시스템 `Toaster.tsx` 를 빠르게 구축
+
+---
 
 ## [결과 & 회고]
 
