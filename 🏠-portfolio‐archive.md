@@ -1,5 +1,5 @@
 ## 🧠 Backlog & Decision Log
-- 👉 [Backlog & Decision Log](https://github.com/f1m1nn2r/portfolio-archive/wiki/%F0%9F%A7%A0-Backlog-&-Decision-Log)
+👉 [Backlog & Decision Log](https://github.com/f1m1nn2r/portfolio-archive/wiki/%F0%9F%A7%A0-Backlog-&-Decision-Log)
 
 ## 🛠 Refactoring Log
 - [[Footer 구조 개편: 관심사 분리를 통한 가독성 및 유지보수성 향상]]
