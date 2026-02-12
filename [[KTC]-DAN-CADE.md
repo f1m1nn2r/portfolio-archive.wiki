@@ -4,7 +4,7 @@
 
 탑뷰 오락실을 돌아다니며 친구들과 미니게임을 즐기는 어린이 대상 멀티플레이 오락실 플랫폼
 
-🔗 [GitHub Repository](https://github.com/DAN-CADE/DANCADE) | [Figma](figma.com/design/fJs1o5wKeaUaDpVaQ5sdl1/DAN-CADE?node-id=0-1&t=43e86eAKnF2PUGp9-1)
+🔗 [GitHub Repository](https://github.com/DAN-CADE/DANCADE) | [Figma](https://www.figma.com/design/fJs1o5wKeaUaDpVaQ5sdl1/DAN-CADE?node-id=0-1&t=9d7mPOUYq5PXVY3a-1)
 
 `작업 기간`
 
