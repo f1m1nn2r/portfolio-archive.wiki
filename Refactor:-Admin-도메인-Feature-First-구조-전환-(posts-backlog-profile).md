@@ -12,7 +12,7 @@ Status: ✅ Done (1차)
 | 난이도 | 상 |
 | 공수 | 상 |
 | 작업일 | 2026-02-16 |
-| 관련 PR | [#3](https://www.notion.so/issues/31)4, #29 |
+| 관련 PR | [#42](https://github.com/f1m1nn2r/portfolio-archive/pull/42) |
 
 ---
 
