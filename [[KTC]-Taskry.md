@@ -4,7 +4,8 @@
 
 칸반보드 기반 프로젝트 관리 협업 환경을 제공하는 웹 기반 협업툴
 
-🔗 [GitHub Repository](https://github.com/Taskry/NextTaskry) | [Figma](https://www.figma.com/design/KCmP7czpoeLBsDDcyrPrS2/Taskry?node-id=2-319&t=OknqigF7Pkj8Xziz-1)
+🔗 [GitHub Repository](https://github.com/Taskry/NextTaskry) | [Figma](https://www.figma.com/design/KCmP7czpoeLBsDDcyrPrS2/Taskry?node-id=2-319&t=OknqigF7Pkj8Xziz-1)  
+📄 [Mid-term Presentation](https://drive.google.com/file/d/1-I2p3NUXei9gXZkDyAvmxgNMK0XxmuJ7/view?usp=drive_link) | [Final Presentation](https://drive.google.com/file/d/1TOLt6r6EOLcS088VZbP0tQBlzvgw4h5C/view?usp=drive_link)
 
 
 `작업 기간`
