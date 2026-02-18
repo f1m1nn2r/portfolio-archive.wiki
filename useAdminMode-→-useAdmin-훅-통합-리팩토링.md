@@ -12,7 +12,7 @@
 | 난이도 | 하 |
 | 공수 | 하 |
 | 작업일 | 2026-02-11 |
-| 관련 PR | [#31](/issues/31) |
+| 관련 PR | [#35](https://github.com/f1m1nn2r/portfolio-archive/pull/35) |
 
 ---
 
