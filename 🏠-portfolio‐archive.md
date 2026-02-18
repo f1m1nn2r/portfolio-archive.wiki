@@ -7,6 +7,7 @@
 - [[Writing → Posts 도메인 리팩토링]]
 - [[useAdminMode → useAdmin 훅 통합 리팩토링]]
 - [[Refactor: Admin 도메인 Feature-First 구조 전환 (posts/backlog/profile)]]
+- [[API 호출 책임 분리: useAppSWR / Domain Client]]
 
 ## 📦 Library Management
 - [[Library Management]]
